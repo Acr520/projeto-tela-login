@@ -1,0 +1,88 @@
+@charset "utf-8";
+*{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+body, html{
+  background: rgb(63, 80, 52);
+  height: 100vh;
+  width: 100vw;
+}
+main{
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+}
+#login{
+  width: 290px;
+  height: 500px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.554);
+  
+}
+#login, #form{
+  background: white;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+#imagem{
+  width: 100%;
+  height: 200px;
+  background: rgba(0, 128, 0, 0.791) url(../imagem/pavao.jpg) no-repeat;
+  background-size: cover;
+}
+#form >h1{
+  padding-bottom: 10px;
+  text-align: center;
+}
+#form >p{
+  padding-bottom: 20px;
+  font-size: .8rem;
+  margin: 10px;
+  letter-spacing: .1rem;
+}
+.campo{
+  background-color: green;
+  height: 45px;
+  border-radius: 8px;
+  margin: 10px 0px;
+}
+label{
+  display: none;
+}
+
+div.campo > i{
+  width: 40px;
+  padding: 7px;
+}
+div.campo >input{
+  background-color: rgb(132, 235, 132);
+  border: none;
+  width: calc(100% - 45px);
+  padding-top: 6px;
+  height: 40px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+div.campo >input:hover{
+  background-color:#cfa ;
+}
+.campo >input[type="submit"]{
+  background-color: green;
+  display: block;
+  width: 100%;
+  height: 45px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.campo >input[type="submit"]:hover{
+  background-color: rgb(1, 166, 1);
+}

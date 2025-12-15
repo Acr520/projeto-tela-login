@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tela de login</title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/mobile.css">
+  <link rel="stylesheet" href="estilos/media-query.css">
+
+</head>
+<body>
+  <main>
+    <section id="login">
+      <div id="imagem"></div>
+      <div id="form">
+        <h1>Login</h1>
+        <p>Seja bem-vindo(a). Faça login para acessar sua conta.</p>
+        <form action="cadastro.php" method="post" autocomplete="on">
+          <div class="campo">
+            <i class="material-icons">person</i>
+            <input type="email" name="email" id="iemail" placeholder="Digite seu email" autocomplete="email" required>
+            <label for="iusu">email</label>
+          </div>
+          <div class="campo">
+            <i class="material-icons">key</i>
+            <input type="password" name="sen" id="isen" placeholder="sua senha" required minlength="6" autocomplete="current-password">
+            <label for="isen">senha</label>
+          </div>
+          <div class="campo">
+            <input type="submit" value="Entrar" >
+          </div>
+          </form>
+      </div>
+      
+    </section>
+  </main>
+  
+</body>
+</html>

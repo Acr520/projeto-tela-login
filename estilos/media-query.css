@@ -1,0 +1,49 @@
+@charset "utf-8";
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  body, html{
+    background: green url(../imagem/green.jpg);
+  }
+  #login{
+    width: 80vw;
+  }
+  #imagem{
+    float: left;
+    width: 40%;
+    height: 100%;
+  }
+  #form{
+    float: right;
+    width: 60%;
+    height: 100%;
+    padding-top: 20px;
+  }
+  #form >p{
+    font-size: 1rem;
+  }
+  
+}
+
+@media screen and (min-width: 992px){
+  body, html{
+    background: green url(../imagem/green.jpg);
+  }
+  #login{
+    width: 80vw;
+  }
+  #imagem{
+    float: right;
+    width: 50%;
+    height: 100%;
+  }
+  #form{
+    float: left;
+    width: 50%;
+    height: 100%;
+    padding-top: 20px;
+  }
+  #form >p{
+    font-size: 1.5rem;
+  }
+  
+}
